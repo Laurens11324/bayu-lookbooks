@@ -1,0 +1,3 @@
+# Wholesale offers are shared by direct link only.
+User-agent: *
+Disallow: /
