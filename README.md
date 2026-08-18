@@ -11,6 +11,7 @@ margins, supplier terms or customer contact details in it.
 (`2nd-brain`, `02-projects/wholesale-lookbooks/`) by `build-lookbook.py` and pushed here by
 `publish.sh`. Editing here just gets overwritten on the next publish.
 
-| Offer | Live at |
-|---|---|
-| TISA Fashion, Bonaire | `/tisa-fashion/` |
+| Lookbook | Live at | Shows |
+|---|---|---|
+| Wholesale Collection | `/collection/` | Photos and sizes only — no prices, no stock figures |
+| TISA Fashion, Bonaire | `/tisa-fashion/` | Priced clearance offer with an order form |
