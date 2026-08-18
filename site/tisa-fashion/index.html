@@ -97,7 +97,6 @@ DATA.disp.forEach(function(sec){
    Every money figure is rounded to cents at LINE level and the totals are the sum of
    those rounded lines, so the columns in the Excel add up exactly to the totals and
    the sticky bar always agrees with the downloaded file. */
-function r2(v){return Math.round(v*100)/100;}
 function qty(pid,si){var i=document.querySelector('input[data-p="'+pid+'"][data-s="'+si+'"]');return {inp:i,q:Math.max(0,parseInt(i.value||0)||0)};}
 function clamp(){PROD.forEach(function(p){p.sizes.forEach(function(s,si){var r=qty(p.pid,si);if(r.q>s.av)r.inp.value=s.av;});});}
 function lines(){var out=[];
@@ -129,6 +128,10 @@ function rec(){clamp();
  document.getElementById('bXls').disabled=t.u===0;document.getElementById('bMail').disabled=t.u===0;
  return t;}
 
+/* Shared browser-side .xlsx writer for the Bayu lookbooks.
+   Pure vanilla JS: a store-method ZIP plus SpreadsheetML, no external library, so the
+   generated pages stay single self-contained files. Inlined at build time by
+   build-lookbook.py and build-collection.py -- edit here, never in a built page. */
 /* ---------- minimal xlsx writer (zip STORE + inline strings, no libraries) ---------- */
 var CRCT=(function(){var t=new Uint32Array(256);for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=(c&1)?(0xEDB88320^(c>>>1)):(c>>>1);t[n]=c>>>0;}return t;})();
 function crc32(u8){var c=0xFFFFFFFF;for(var i=0;i<u8.length;i++)c=CRCT[(c^u8[i])&0xFF]^(c>>>8);return (c^0xFFFFFFFF)>>>0;}
@@ -212,11 +215,45 @@ function buildXlsx(rows,cols){
   {name:'xl/worksheets/sheet1.xml',data:te(sheetXml(rows,cols))}];
  return zipStore(f);}
 
-/* ---------- the orderlist ---------- */
+/* ---------- cell helpers ---------- */
 function S(v,s){return {v:v,s:s||0};}
 function N(v,s){return {v:v,t:'n',s:s||0};}
+function r2(v){return Math.round(v*100)/100;}
+function csvOf(rows){return rows.map(function(cs){return cs.map(function(c){
+ if(c===null||c===undefined)return '';var v=String(c.v);
+ return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}).join(',')}).join('\n');}
+
+/* ---------- hand the file to the viewer ----------
+   Works on any static host via a blob link. Inside the claude.ai artifact viewer that is
+   blocked, so use claude.use("downloads") there, falling back to CSV because .xlsx is not
+   on that viewer's allowlist. Returns 'saved' | 'declined' | 'failed'. */
+async function saveGeneratedFile(bytes,fname,csvRows){
+ try{
+  if(window.claude&&typeof window.claude.use==='function'){
+   var dl=await window.claude.use('downloads');
+   if(dl){
+    try{await dl.save({filename:fname,data:bytes});return 'saved';}
+    catch(err){
+     if(err&&(err.code==='rejected_extension'||err.code==='extension_not_enabled')){
+      try{await dl.save({filename:fname.replace(/\.xlsx$/,'.csv'),data:csvOf(csvRows)});return 'saved';}catch(e2){}
+     }
+     if(err&&err.code==='declined')return 'declined';
+    }
+   }
+  }
+  var blob=new Blob([bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+  var url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download=fname;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(url)},2000);
+  return 'saved';
+ }catch(e){return 'failed';}
+}
+function todayISO(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+
+
+/* ---------- the orderlist ---------- */
 function orderRows(L,t){
- var d=new Date(),iso=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+ var iso=todayISO();
  var r=[[S('BAYU THE LABEL — WHOLESALE ORDER',1)],
         [S('Customer',4),S(CUSTOMER)],
         [S('Order date',4),S(iso)],
@@ -247,38 +284,19 @@ var COLW=[20,22,11,10,16,7,11,20,15,15,11,11,15,15];
 async function makeOrderlist(){
  var t=rec(),L=lines();
  if(!L.length){alert('Please enter some quantities first.');return;}
- var bytes=buildXlsx(orderRows(L,t),COLW);
- var d=new Date(),iso=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
- var fname='bayu-order-'+SLUG+'-'+iso+'.xlsx';
- var btn=document.getElementById('bXls'),old=btn.textContent;btn.textContent='Preparing…';btn.disabled=true;
- try{
-  /* claude.ai artifact runtime, when the page is hosted there */
-  if(window.claude&&typeof window.claude.use==='function'){
-   var dl=await window.claude.use('downloads');
-   if(dl){
-    try{await dl.save({filename:fname,data:bytes});done();return;}
-    catch(err){
-     if(err&&(err.code==='rejected_extension'||err.code==='extension_not_enabled')){
-      /* xlsx not allowed in this viewer -- give them the same table as CSV */
-      try{await dl.save({filename:fname.replace(/\.xlsx$/,'.csv'),data:csvOf(orderRows(L,t))});done();return;}catch(e2){}
-     } else if(err&&err.code==='declined'){restore();return;}
-    }
-   }
-  }
-  /* any normal static host */
-  var blob=new Blob([bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
-  var url=URL.createObjectURL(blob),a=document.createElement('a');
-  a.href=url;a.download=fname;document.body.appendChild(a);a.click();a.remove();
-  setTimeout(function(){URL.revokeObjectURL(url)},2000);
-  done();
- }catch(e){alert('Sorry, the orderlist could not be created here. Please press "Email order" instead.');restore();}
- function done(){btn.textContent='Orderlist saved ✓';setTimeout(restore,2500);
-  document.getElementById('hint').innerHTML='Your orderlist has been saved. Please <b>email it back to us</b> at '+TO+' and we will confirm stock and send the invoice.';}
+ var rows=orderRows(L,t),bytes=buildXlsx(rows,COLW);
+ var fname='bayu-order-'+SLUG+'-'+todayISO()+'.xlsx';
+ var btn=document.getElementById('bXls'),old=btn.textContent;
+ btn.textContent='Preparing…';btn.disabled=true;
+ var res=await saveGeneratedFile(bytes,fname,rows);
+ if(res==='saved'){
+  btn.textContent='Orderlist saved ✓';
+  document.getElementById('hint').innerHTML='Your orderlist has been saved. Please <b>email it back to us</b> at '+TO+' and we will confirm stock and send the invoice.';
+  setTimeout(restore,2500);
+ }else if(res==='declined'){restore();}
+ else{alert('Sorry, the orderlist could not be created here. Please press "Email order" instead.');restore();}
  function restore(){btn.textContent=old;btn.disabled=false;}
 }
-function csvOf(rows){return rows.map(function(cs){return cs.map(function(c){
- if(c===null||c===undefined)return '';var v=String(c.v);
- return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}).join(',')}).join('\n');}
 
 /* ---------- email fallback ---------- */
 function summary(){var t=rec(),L=lines();if(!L.length)return null;

@@ -3,18 +3,23 @@
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
 <title>Bayu the Label &mdash; Wholesale Collection</title>
 <style>
-:root{--ink:#1f2a37;--muted:#6b7280;--line:#e7e3da;--bg:#f6f3ee;--card:#fff;--accent:#1F3B57}
+:root{--ink:#1f2a37;--muted:#6b7280;--line:#e7e3da;--bg:#f6f3ee;--card:#fff;--accent:#1F3B57;--green:#2A6E3F}
 *{box-sizing:border-box}
 body{margin:0;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
 color:var(--ink);background:var(--bg);line-height:1.5}
-.wrap{max-width:1180px;margin:0 auto;padding:34px 18px 60px}
+.wrap{max-width:1180px;margin:0 auto;padding:34px 18px 150px}
 .head{text-align:center;padding-bottom:22px;border-bottom:3px solid var(--accent)}
-.head h1{font-family:Georgia,serif;font-size:34px;letter-spacing:.01em;margin:0 0 6px;color:var(--accent)}
+.head h1{font-family:Georgia,serif;font-size:34px;margin:0 0 6px;color:var(--accent)}
 .head .subtitle{color:var(--muted);font-size:15px;margin:0}
 .terms{background:var(--accent);color:#fff;border-radius:12px;padding:15px 20px;margin:22px 0 6px;
 font-size:15px;text-align:center}
-.terms b{font-weight:600}
-.intro{color:var(--muted);font-size:14px;text-align:center;margin:14px auto 0;max-width:720px}
+.how{background:#f4f1ea;border:1px solid var(--line);border-radius:12px;padding:12px 18px;
+margin:12px 0 4px;font-size:13.5px}
+.how b{color:var(--accent)}.how ol{margin:6px 0 0;padding-left:20px}.how li{margin:2px 0}
+.who{margin:14px 0 4px;text-align:center;font-size:14px;color:var(--muted)}
+.who input{margin-left:8px;padding:7px 11px;border:1px solid #d8d2c6;border-radius:8px;
+font-size:14px;min-width:260px;color:var(--ink)}
+.who input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(31,59,87,.12)}
 .set{background:var(--card);border:1px solid var(--line);border-radius:16px;
 padding:20px 22px 24px;margin:26px 0}
 .seth{font-family:Georgia,serif;font-size:24px;color:var(--accent);margin:0 0 14px;
@@ -26,18 +31,36 @@ border-radius:12px;padding:3px 10px}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 @media(max-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:680px){.grid{grid-template-columns:repeat(2,1fr)}}
-.card{margin:0}
+.card{margin:0;display:flex;flex-direction:column}
 .ph{width:100%;aspect-ratio:4/5;object-fit:cover;background:#efece5;display:block;
 border-radius:10px;border:1px solid var(--line)}
 .cap{padding:9px 2px 0}
 .nm{font-size:15px;font-weight:600;margin:0;line-height:1.25}
-.kind{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.09em;margin:3px 0 0}
-.sz{font-size:12.5px;color:var(--muted);margin:5px 0 0;font-variant-numeric:tabular-nums}
+.kind{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.09em;margin:3px 0 7px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+td{padding:3px 0;border-bottom:1px solid #f3f0e9}
+.sz{font-weight:600}
+input[type=number]{width:56px;padding:5px 4px;border:1px solid #d8d2c6;border-radius:7px;
+font-size:14px;text-align:center}
+input[type=number]:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(31,59,87,.12)}
+.sub{margin-top:7px;padding-top:6px;border-top:1px dashed #ddd7ca;font-size:12.5px;display:none}
+.sub.on{display:block}.sub b{color:var(--accent)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:2px solid var(--accent);
+box-shadow:0 -6px 20px rgba(0,0,0,.06);z-index:9}
+.bar .in{max-width:1180px;margin:0 auto;padding:10px 18px;display:flex;flex-wrap:wrap;
+align-items:center;gap:10px 24px}
+.stat .l{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.stat .v{font-size:19px;font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat .v small{font-size:12px;color:var(--muted);font-weight:500}
+.btn{background:var(--accent);color:#fff;border:0;border-radius:9px;padding:10px 16px;
+font-size:14px;font-weight:600;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--accent);border:1.5px solid var(--accent)}
+.btn:active{transform:scale(.98)}.btn[disabled]{opacity:.55;cursor:default}
+.push{margin-left:auto;display:flex;gap:8px}
+.hint{font-size:12px;color:var(--muted);flex-basis:100%;margin:-2px 0 0}
 .foot{margin-top:34px;padding-top:22px;border-top:1px solid var(--line);
 text-align:center;color:var(--muted);font-size:13.5px}
 .foot a{color:var(--accent)}
-.foot .cta{color:var(--ink);font-size:15px;margin-bottom:8px}
-@media print{body{background:#fff}.set{break-inside:avoid;border:none;padding:0}}
 </style></head><body><div class=wrap>
 
 <header class=head>
@@ -46,15 +69,253 @@ text-align:center;color:var(--muted);font-size:13.5px}
 </header>
 
 <div class=terms><b>Payment terms, quantities and prices to be decided in discussion.</b></div>
-<p class=intro>Every colour is shown as a set &mdash; tops and bottoms that go together.
-Sizes listed are the sizes we currently carry. Tell us which colours and sizes interest you
-and we will put a proposal together.</p>
+<div class=how><b>How it works</b><ol>
+<li>Type how many pieces you would like <b>per size</b>.</li>
+<li>Press <b>Make orderlist</b> at the bottom &mdash; you get an Excel file with your whole
+request: styles, colours, sizes, barcodes, quantities and weight.</li>
+<li>Email it back to us and we will confirm availability, prices and terms.</li>
+</ol></div>
+<p class=who><label>Your shop / company name<input id=who type=text placeholder="e.g. TISA Fashion, Bonaire" oninput=rec()></label></p>
 
-<section class=set><h2 class=seth>Leo</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-45.jpg?width=700" alt="Suba Top Leo"><figcaption class=cap><p class=nm>Suba Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-65.jpg?width=700" alt="Luma Top Leo"><figcaption class=cap><p class=nm>Luma Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-37.jpg?width=700" alt="Yeme Top Leo"><figcaption class=cap><p class=nm>Yeme Top</p><p class=kind>Top</p><p class=sz>XS &middot; S</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-66.jpg?width=700" alt="Sena Bottom Leo"><figcaption class=cap><p class=nm>Sena Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-46.jpg?width=700" alt="Mia Bottom Leo"><figcaption class=cap><p class=nm>Mia Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-44.jpg?width=700" alt="Lemi Bottom Leo"><figcaption class=cap><p class=nm>Lemi Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure></div></section><section class=set><h2 class=seth>Prume</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-27.jpg?width=700" alt="Suba Top Prume"><figcaption class=cap><p class=nm>Suba Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-19.jpg?width=700" alt="Ré Top Prume"><figcaption class=cap><p class=nm>Ré Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/bayu_mann-20.jpg?width=700" alt="Lemi Bottom Prume"><figcaption class=cap><p class=nm>Lemi Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-34.jpg?width=700" alt="Sena Bottom Prume"><figcaption class=cap><p class=nm>Sena Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L</p></figcaption></figure></div></section><section class=set><h2 class=seth>Cacao</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-25.jpg?width=700" alt="Suba Top Cacao"><figcaption class=cap><p class=nm>Suba Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-17.jpg?width=700" alt="Ré Top Cacao"><figcaption class=cap><p class=nm>Ré Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannDec-13.jpg?width=700" alt="Reve Top Cacao"><figcaption class=cap><p class=nm>Reve Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/bayu_mann-18.jpg?width=700" alt="Lemi Bottom Cacao"><figcaption class=cap><p class=nm>Lemi Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannDec-73.jpg?width=700" alt="Scrunchie Cacao"><figcaption class=cap><p class=nm>Scrunchie</p><p class=kind>Accessory</p><p class=sz>One size</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannAccsMay-19.jpg?width=700" alt="Bayu Tote Bag Cacao"><figcaption class=cap><p class=nm>Bayu Tote Bag</p><p class=kind>Accessory</p><p class=sz>One size</p></figcaption></figure></div></section><section class=set><h2 class=seth>Cobalt Blue</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannAccsMay-1.jpg?width=700" alt="Ita Top Cobalt Blue"><figcaption class=cap><p class=nm>Ita Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL &middot; 2XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/IMG_1576.jpg?width=700" alt="Tini Bottom Cobalt Blue"><figcaption class=cap><p class=nm>Tini Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure></div></section><section class=set><h2 class=seth>Cream</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-23.jpg?width=700" alt="Ré Top Cream"><figcaption class=cap><p class=nm>Ré Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-24.jpg?width=700" alt="Lemi Bottom Cream"><figcaption class=cap><p class=nm>Lemi Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L</p></figcaption></figure></div></section><section class=set><h2 class=seth>Champagne Silk</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-27.jpg?width=700" alt="Luma Top Champagne Silk"><figcaption class=cap><p class=nm>Luma Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-28.jpg?width=700" alt="Sena Bottom Champagne Silk"><figcaption class=cap><p class=nm>Sena Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannDec-72.jpg?width=700" alt="Scrunchie Champagne Silk"><figcaption class=cap><p class=nm>Scrunchie</p><p class=kind>Accessory</p><p class=sz>One size</p></figcaption></figure></div></section><section class=set><h2 class=seth>Spiced Clay</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuNovmann-11.jpg?width=700" alt="No Rules Top Spiced Clay"><figcaption class=cap><p class=nm>No Rules Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL &middot; 2XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuNovmann-12.jpg?width=700" alt="Midnight Tie Bottom Spiced Clay"><figcaption class=cap><p class=nm>Midnight Tie Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure></div></section><section class=set><h2 class=seth>Bitter Kiss</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuNovmann-9.jpg?width=700" alt="No Rules Top Bitter Kiss"><figcaption class=cap><p class=nm>No Rules Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL &middot; 2XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuNovmann-10.jpg?width=700" alt="Midnight Tie Bottom Bitter Kiss"><figcaption class=cap><p class=nm>Midnight Tie Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure></div></section><section class=set><h2 class=seth>Oasis</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-11.jpg?width=700" alt="Tropicana Top Oasis"><figcaption class=cap><p class=nm>Tropicana Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-14.jpg?width=700" alt="Bora Top Oasis"><figcaption class=cap><p class=nm>Bora Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-16.jpg?width=700" alt="Cabana Top Oasis"><figcaption class=cap><p class=nm>Cabana Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-4.jpg?width=700" alt="Aloha Bottom Oasis"><figcaption class=cap><p class=nm>Aloha Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-4.jpg?width=700" alt="Oahu Bottom Oasis"><figcaption class=cap><p class=nm>Oahu Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure></div></section><section class=set><h2 class=seth>Coral</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-9.jpg?width=700" alt="Tropicana Top Coral"><figcaption class=cap><p class=nm>Tropicana Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-5.jpg?width=700" alt="Cabana Top Coral"><figcaption class=cap><p class=nm>Cabana Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-12.jpg?width=700" alt="Aloha Bottom Coral"><figcaption class=cap><p class=nm>Aloha Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure></div></section><section class=set><h2 class=seth>Palm</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-20.jpg?width=700" alt="Rio Top Palm"><figcaption class=cap><p class=nm>Rio Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-5.jpg?width=700" alt="Tropicana Top Palm"><figcaption class=cap><p class=nm>Tropicana Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-21.jpg?width=700" alt="Tiki Bottom Palm"><figcaption class=cap><p class=nm>Tiki Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-10.jpg?width=700" alt="Fiji Bottom Palm"><figcaption class=cap><p class=nm>Fiji Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure></div></section><section class=set><h2 class=seth>Dusty Lilac</h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMay-21.jpg?width=700" alt="Ro Top Dusty Lilac"><figcaption class=cap><p class=nm>Ro Top</p><p class=kind>Top</p><p class=sz>XS &middot; S &middot; M &middot; L</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMay-12.jpg?width=700" alt="Nia Bottom Dusty Lilac"><figcaption class=cap><p class=nm>Nia Bottom</p><p class=kind>Bottom</p><p class=sz>XS &middot; S &middot; M &middot; L &middot; XL</p></figcaption></figure></div></section><section class=set><h2 class=seth>Toffee<span class=tag>Resort wear</span></h2><div class=grid><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/IMG_7622.jpg?width=700" alt="Olia Top Toffee"><figcaption class=cap><p class=nm>Olia Top</p><p class=kind>Top</p><p class=sz>S &middot; M</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/IMG_7605.jpg?width=700" alt="Niva Pants Toffee"><figcaption class=cap><p class=nm>Niva Pants</p><p class=kind>Pants</p><p class=sz>S &middot; M</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/IMG_7618.jpg?width=700" alt="Capri Pants Toffee"><figcaption class=cap><p class=nm>Capri Pants</p><p class=kind>Pants</p><p class=sz>S &middot; M</p></figcaption></figure><figure class=card><img class=ph loading=lazy src="https://cdn.shopify.com/s/files/1/2655/8746/files/A7302D2E-B702-44B1-BFDD-0D5AB82444D0.png?width=700" alt="Solea Mini Skirt Toffee"><figcaption class=cap><p class=nm>Solea Mini Skirt</p><p class=kind>Skirt</p><p class=sz>S &middot; M</p></figcaption></figure></div></section>
+<div id=root></div>
 
 <footer class=foot>
-<p class=cta>Interested in any of these? Let us know which colours and sizes.</p>
 <p><a href="mailto:laurens@bayuthelabel.com">laurens@bayuthelabel.com</a> &middot; <a href="https://bayuthelabel.com">bayuthelabel.com</a></p>
 <p>Bayu The Label B.V. &middot; Binckhorstlaan 36 H01, 2516BE Den Haag, The Netherlands</p>
 </footer>
-</div></body></html>
+</div>
+
+<div class=bar><div class=in>
+<div class=stat><div class=l>Pieces</div><div class=v id=tU>0</div></div>
+<div class=stat><div class=l>Total weight</div><div class=v id=tW>0 <small>kg</small></div></div>
+<div class=stat><div class=l>Styles</div><div class=v id=tS>0</div></div>
+<div class=push><button class="btn ghost" id=bMail onclick=emailOrder()>Email request</button><button class=btn id=bXls onclick=makeOrderlist()>Make orderlist</button></div>
+<div class=hint id=hint>Fill in the quantities, then press <b>Make orderlist</b> to download your request as an Excel file &mdash; then email it back to us.</div>
+</div></div>
+
+<script>
+var TO="laurens@bayuthelabel.com",TERMS="Payment terms, quantities and prices to be decided in discussion.",SLUG="bayu-collection";
+var DATA={"prod": [{"pid": 0, "name": "Suba Top", "kind": "Top", "colour": "Leo", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-45.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097523384391", "wt": 80}, {"sz": "S", "bc": "6097524698688", "wt": 83}, {"sz": "M", "bc": "6097523110143", "wt": 86}, {"sz": "L", "bc": "6097523549592", "wt": 89}, {"sz": "XL", "bc": "6097525578569", "wt": 92}]}, {"pid": 1, "name": "Luma Top", "kind": "Top", "colour": "Leo", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-65.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097537114144", "wt": 63}, {"sz": "S", "bc": "6097524685640", "wt": 64}, {"sz": "M", "bc": "6097528594580", "wt": 68}, {"sz": "L", "bc": "6097524499490", "wt": 70}]}, {"pid": 2, "name": "Yeme Top", "kind": "Top", "colour": "Leo", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-37.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097522285248", "wt": 88}, {"sz": "S", "bc": "6097527136170", "wt": 92}]}, {"pid": 3, "name": "Sena Bottom", "kind": "Bottom", "colour": "Leo", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-66.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097522861848", "wt": 96}, {"sz": "S", "bc": "6097541338307", "wt": 100}, {"sz": "M", "bc": "6097522225237", "wt": 103}, {"sz": "L", "bc": "6097532076096", "wt": 106}, {"sz": "XL", "bc": "6097529750794", "wt": 112}]}, {"pid": 4, "name": "Mia Bottom", "kind": "Bottom", "colour": "Leo", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-46.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097529148195", "wt": 68}, {"sz": "S", "bc": "6097526711781", "wt": 72}, {"sz": "M", "bc": "6097529818807", "wt": 74}, {"sz": "L", "bc": "6097530222259", "wt": 78}, {"sz": "XL", "bc": "6097527941965", "wt": 80}]}, {"pid": 5, "name": "Lemi Bottom", "kind": "Bottom", "colour": "Leo", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/Bayu_Mann_May-44.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097528616671", "wt": 90}, {"sz": "S", "bc": "6097545922984", "wt": 94}, {"sz": "M", "bc": "6097523213226", "wt": 98}, {"sz": "L", "bc": "6097523617642", "wt": 100}, {"sz": "XL", "bc": "6097534438410", "wt": 104}]}, {"pid": 6, "name": "Suba Top", "kind": "Top", "colour": "Prume", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-27.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097530050067", "wt": 80}, {"sz": "S", "bc": "6097525286235", "wt": 83}, {"sz": "M", "bc": "6097538773791", "wt": 86}, {"sz": "L", "bc": "6097532818825", "wt": 89}]}, {"pid": 7, "name": "Ré Top", "kind": "Top", "colour": "Prume", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-19.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097524544558", "wt": 120}, {"sz": "S", "bc": "6097544344398", "wt": 122}, {"sz": "M", "bc": "6097532367309", "wt": 124}]}, {"pid": 8, "name": "Lemi Bottom", "kind": "Bottom", "colour": "Prume", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/bayu_mann-20.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097530858847", "wt": 90}, {"sz": "S", "bc": "6097543736729", "wt": 94}, {"sz": "M", "bc": "6097536825829", "wt": 98}, {"sz": "L", "bc": "6097532324333", "wt": 100}]}, {"pid": 9, "name": "Sena Bottom", "kind": "Bottom", "colour": "Prume", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-34.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097535051069", "wt": 96}, {"sz": "S", "bc": "6097541477433", "wt": 100}, {"sz": "M", "bc": "6097546571556", "wt": 103}, {"sz": "L", "bc": "6097531985948", "wt": 106}]}, {"pid": 10, "name": "Suba Top", "kind": "Top", "colour": "Cacao", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-25.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097540053089", "wt": 80}, {"sz": "S", "bc": "6097544047046", "wt": 83}, {"sz": "M", "bc": "6097523565509", "wt": 86}, {"sz": "L", "bc": "6097530674683", "wt": 89}]}, {"pid": 11, "name": "Ré Top", "kind": "Top", "colour": "Cacao", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-17.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097534423423", "wt": 120}, {"sz": "S", "bc": "6097532659602", "wt": 122}, {"sz": "M", "bc": "6097541537502", "wt": 124}]}, {"pid": 12, "name": "Reve Top", "kind": "Top", "colour": "Cacao", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannDec-13.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097531248234", "wt": 110}, {"sz": "S", "bc": "6097529131135", "wt": 110}, {"sz": "M", "bc": "6097544175138", "wt": 110}, {"sz": "L", "bc": "6097530182195", "wt": 110}, {"sz": "XL", "bc": "6097531158106", "wt": 110}]}, {"pid": 13, "name": "Lemi Bottom", "kind": "Bottom", "colour": "Cacao", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/bayu_mann-18.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097533454459", "wt": 90}, {"sz": "S", "bc": "6097554487429", "wt": 94}, {"sz": "M", "bc": "6097533836828", "wt": 98}]}, {"pid": 14, "name": "Scrunchie", "kind": "Accessory", "colour": "Cacao", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannDec-73.jpg?width=700", "sizes": [{"sz": "One size", "bc": "6097556435428", "wt": 40}]}, {"pid": 15, "name": "Bayu Tote Bag", "kind": "Accessory", "colour": "Cacao", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannAccsMay-19.jpg?width=700", "sizes": [{"sz": "One size", "bc": "6097530885881", "wt": 270}]}, {"pid": 16, "name": "Ita Top", "kind": "Top", "colour": "Cobalt Blue", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannAccsMay-1.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097533825891", "wt": 45}, {"sz": "S", "bc": "6097530776738", "wt": 45}, {"sz": "M", "bc": "6097525317380", "wt": 45}, {"sz": "L", "bc": "6097525314396", "wt": 45}, {"sz": "XL", "bc": "6097542353378", "wt": 45}, {"sz": "2XL", "bc": "6097545833846", "wt": 45}]}, {"pid": 17, "name": "Tini Bottom", "kind": "Bottom", "colour": "Cobalt Blue", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/IMG_1576.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097524590593", "wt": 60}, {"sz": "S", "bc": "6097536095086", "wt": 60}, {"sz": "M", "bc": "6097525112107", "wt": 60}, {"sz": "L", "bc": "6097527079040", "wt": 60}, {"sz": "XL", "bc": "6097540630655", "wt": 60}]}, {"pid": 18, "name": "Ré Top", "kind": "Top", "colour": "Cream", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-23.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097523681612", "wt": 120}, {"sz": "S", "bc": "6097532981901", "wt": 122}, {"sz": "M", "bc": "6097542434459", "wt": 124}]}, {"pid": 19, "name": "Lemi Bottom", "kind": "Bottom", "colour": "Cream", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/bayumann-24.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097533671634", "wt": 90}, {"sz": "S", "bc": "6097527655626", "wt": 94}, {"sz": "M", "bc": "6097528989942", "wt": 98}, {"sz": "L", "bc": "6097522556546", "wt": 100}]}, {"pid": 20, "name": "Luma Top", "kind": "Top", "colour": "Champagne Silk", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-27.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097531997972", "wt": 74}, {"sz": "S", "bc": "6097549582528", "wt": 74}, {"sz": "M", "bc": "6097525479446", "wt": 74}, {"sz": "L", "bc": "6097523156134", "wt": 74}, {"sz": "XL", "bc": "6097532391342", "wt": 74}]}, {"pid": 21, "name": "Sena Bottom", "kind": "Bottom", "colour": "Champagne Silk", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-28.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097526264294", "wt": 99}, {"sz": "S", "bc": "6097551099076", "wt": 99}, {"sz": "M", "bc": "6097526639672", "wt": 99}, {"sz": "L", "bc": "6097531258288", "wt": 99}, {"sz": "XL", "bc": "6097552968920", "wt": 99}]}, {"pid": 22, "name": "Scrunchie", "kind": "Accessory", "colour": "Champagne Silk", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannDec-72.jpg?width=700", "sizes": [{"sz": "One size", "bc": "6097537629600", "wt": 40}]}, {"pid": 23, "name": "No Rules Top", "kind": "Top", "colour": "Spiced Clay", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuNovmann-11.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097525394329", "wt": 45}, {"sz": "S", "bc": "6097532018065", "wt": 45}, {"sz": "M", "bc": "6097536334321", "wt": 45}, {"sz": "L", "bc": "6097522850804", "wt": 45}, {"sz": "XL", "bc": "6097531787740", "wt": 45}, {"sz": "2XL", "bc": "6097543532536", "wt": 45}]}, {"pid": 24, "name": "Midnight Tie Bottom", "kind": "Bottom", "colour": "Spiced Clay", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuNovmann-12.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097554117128", "wt": 60}, {"sz": "S", "bc": "6097537540592", "wt": 60}, {"sz": "M", "bc": "6097539065048", "wt": 60}, {"sz": "L", "bc": "6097522035058", "wt": 60}, {"sz": "XL", "bc": "6097543030063", "wt": 60}]}, {"pid": 25, "name": "No Rules Top", "kind": "Top", "colour": "Bitter Kiss", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuNovmann-9.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097530886819", "wt": 45}, {"sz": "S", "bc": "6097528258260", "wt": 45}, {"sz": "M", "bc": "6097531142112", "wt": 45}, {"sz": "L", "bc": "6097535124169", "wt": 45}, {"sz": "XL", "bc": "6097523527576", "wt": 45}, {"sz": "2XL", "bc": "6097522326378", "wt": 45}]}, {"pid": 26, "name": "Midnight Tie Bottom", "kind": "Bottom", "colour": "Bitter Kiss", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuNovmann-10.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097523230254", "wt": 60}, {"sz": "S", "bc": "6097540341322", "wt": 60}, {"sz": "M", "bc": "6097522272224", "wt": 60}, {"sz": "L", "bc": "6097535365395", "wt": 60}, {"sz": "XL", "bc": "6097526013069", "wt": 60}]}, {"pid": 27, "name": "Tropicana Top", "kind": "Top", "colour": "Oasis", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-11.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097548442489", "wt": 120}, {"sz": "S", "bc": "6097543560591", "wt": 120}, {"sz": "M", "bc": "6097523994903", "wt": 120}, {"sz": "L", "bc": "6097528825837", "wt": 120}, {"sz": "XL", "bc": "6097536097004", "wt": 120}]}, {"pid": 28, "name": "Bora Top", "kind": "Top", "colour": "Oasis", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-14.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097535148103", "wt": 120}, {"sz": "S", "bc": "6097522167148", "wt": 120}, {"sz": "M", "bc": "6097528328369", "wt": 120}, {"sz": "L", "bc": "6097525445489", "wt": 120}, {"sz": "XL", "bc": "6097531387308", "wt": 120}]}, {"pid": 29, "name": "Cabana Top", "kind": "Top", "colour": "Oasis", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-16.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097548087062", "wt": 110}, {"sz": "S", "bc": "6097552287250", "wt": 110}, {"sz": "M", "bc": "6097550485405", "wt": 110}, {"sz": "L", "bc": "6097527327349", "wt": 110}, {"sz": "XL", "bc": "6097524052091", "wt": 110}]}, {"pid": 30, "name": "Aloha Bottom", "kind": "Bottom", "colour": "Oasis", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-4.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097532065038", "wt": 70}, {"sz": "S", "bc": "6097546129122", "wt": 70}, {"sz": "M", "bc": "6097542361311", "wt": 70}, {"sz": "L", "bc": "6097527424437", "wt": 70}, {"sz": "XL", "bc": "6097527824886", "wt": 70}]}, {"pid": 31, "name": "Oahu Bottom", "kind": "Bottom", "colour": "Oasis", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-4.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097539890817", "wt": 70}, {"sz": "S", "bc": "6097535161188", "wt": 70}, {"sz": "M", "bc": "6097525352336", "wt": 70}, {"sz": "L", "bc": "6097524761757", "wt": 70}, {"sz": "XL", "bc": "6097526098059", "wt": 70}]}, {"pid": 32, "name": "Tropicana Top", "kind": "Top", "colour": "Coral", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-9.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097525035055", "wt": 120}, {"sz": "S", "bc": "6097529284244", "wt": 120}, {"sz": "M", "bc": "6097522043060", "wt": 120}, {"sz": "L", "bc": "6097535527526", "wt": 120}, {"sz": "XL", "bc": "6097523626699", "wt": 120}]}, {"pid": 33, "name": "Cabana Top", "kind": "Top", "colour": "Coral", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-5.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097522798755", "wt": 110}, {"sz": "S", "bc": "6097551085000", "wt": 110}, {"sz": "M", "bc": "6097543755775", "wt": 110}, {"sz": "L", "bc": "6097523831857", "wt": 110}, {"sz": "XL", "bc": "6097522246270", "wt": 110}]}, {"pid": 34, "name": "Aloha Bottom", "kind": "Bottom", "colour": "Coral", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannFeb-12.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097524543506", "wt": 70}, {"sz": "S", "bc": "6097544982958", "wt": 70}, {"sz": "M", "bc": "6097531246278", "wt": 70}, {"sz": "L", "bc": "6097523452410", "wt": 70}, {"sz": "XL", "bc": "6097523297240", "wt": 70}]}, {"pid": 35, "name": "Rio Top", "kind": "Top", "colour": "Palm", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-20.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097523741729", "wt": 65}, {"sz": "S", "bc": "6097530743761", "wt": 65}, {"sz": "M", "bc": "6097522762732", "wt": 65}, {"sz": "L", "bc": "6097538097019", "wt": 65}, {"sz": "XL", "bc": "6097533876824", "wt": 65}]}, {"pid": 36, "name": "Tropicana Top", "kind": "Top", "colour": "Palm", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-5.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097524976922", "wt": 120}, {"sz": "S", "bc": "6097535518548", "wt": 120}, {"sz": "M", "bc": "6097528977925", "wt": 120}, {"sz": "L", "bc": "6097546697669", "wt": 120}]}, {"pid": 37, "name": "Tiki Bottom", "kind": "Bottom", "colour": "Palm", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-21.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097532760742", "wt": 55}, {"sz": "S", "bc": "6097539241220", "wt": 55}, {"sz": "M", "bc": "6097535492473", "wt": 55}, {"sz": "L", "bc": "6097532655628", "wt": 55}, {"sz": "XL", "bc": "6097527164128", "wt": 55}]}, {"pid": 38, "name": "Fiji Bottom", "kind": "Bottom", "colour": "Palm", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMarch-10.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097529335328", "wt": 70}, {"sz": "S", "bc": "6097531413427", "wt": 70}, {"sz": "M", "bc": "6097526998915", "wt": 70}, {"sz": "L", "bc": "6097547224291", "wt": 70}, {"sz": "XL", "bc": "6097540088050", "wt": 70}]}, {"pid": 39, "name": "Ro Top", "kind": "Top", "colour": "Dusty Lilac", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMay-21.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097534090045", "wt": 100}, {"sz": "S", "bc": "6097551834820", "wt": 100}, {"sz": "M", "bc": "6097540323373", "wt": 100}, {"sz": "L", "bc": "6097528957927", "wt": 100}]}, {"pid": 40, "name": "Nia Bottom", "kind": "Bottom", "colour": "Dusty Lilac", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/BayuMannMay-12.jpg?width=700", "sizes": [{"sz": "XS", "bc": "6097539242241", "wt": 80}, {"sz": "S", "bc": "6097540130100", "wt": 80}, {"sz": "M", "bc": "6097532911977", "wt": 80}, {"sz": "L", "bc": "6097524184167", "wt": 80}, {"sz": "XL", "bc": "6097525660684", "wt": 80}]}, {"pid": 41, "name": "Olia Top", "kind": "Top", "colour": "Toffee", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/IMG_7622.jpg?width=700", "sizes": [{"sz": "S", "bc": "6097523353397", "wt": 450}, {"sz": "M", "bc": "6097523159166", "wt": 450}]}, {"pid": 42, "name": "Niva Pants", "kind": "Pants", "colour": "Toffee", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/IMG_7605.jpg?width=700", "sizes": [{"sz": "S", "bc": "6097547486415", "wt": 750}, {"sz": "M", "bc": "6097523412421", "wt": 750}]}, {"pid": 43, "name": "Capri Pants", "kind": "Pants", "colour": "Toffee", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/IMG_7618.jpg?width=700", "sizes": [{"sz": "S", "bc": "6097534278214", "wt": 350}, {"sz": "M", "bc": "6097523911900", "wt": 350}]}, {"pid": 44, "name": "Solea Mini Skirt", "kind": "Skirt", "colour": "Toffee", "img": "https://cdn.shopify.com/s/files/1/2655/8746/files/A7302D2E-B702-44B1-BFDD-0D5AB82444D0.png?width=700", "sizes": [{"sz": "S", "bc": "6097523895873", "wt": 300}, {"sz": "M", "bc": "6097528120116", "wt": 300}]}], "disp": [{"colour": "Leo", "note": "", "pids": [0, 1, 2, 3, 4, 5]}, {"colour": "Prume", "note": "", "pids": [6, 7, 8, 9]}, {"colour": "Cacao", "note": "", "pids": [10, 11, 12, 13, 14, 15]}, {"colour": "Cobalt Blue", "note": "", "pids": [16, 17]}, {"colour": "Cream", "note": "", "pids": [18, 19]}, {"colour": "Champagne Silk", "note": "", "pids": [20, 21, 22]}, {"colour": "Spiced Clay", "note": "", "pids": [23, 24]}, {"colour": "Bitter Kiss", "note": "", "pids": [25, 26]}, {"colour": "Oasis", "note": "", "pids": [27, 28, 29, 30, 31]}, {"colour": "Coral", "note": "", "pids": [32, 33, 34]}, {"colour": "Palm", "note": "", "pids": [35, 36, 37, 38]}, {"colour": "Dusty Lilac", "note": "", "pids": [39, 40]}, {"colour": "Toffee", "note": "Resort wear", "pids": [41, 42, 43, 44]}]},PROD=DATA.prod;
+var root=document.getElementById('root');
+DATA.disp.forEach(function(sec){
+ var s=document.createElement('section');s.className='set';
+ var h='<h2 class=seth>'+sec.colour+(sec.note?' <span class=tag>'+sec.note+'</span>':'')+'</h2>';
+ var cards=sec.pids.map(function(pid){var p=PROD[pid];
+  var rows=p.sizes.map(function(sz,si){
+   return '<tr><td class=sz>'+sz.sz+'</td><td style="text-align:right">'+
+    '<input type=number min=0 step=1 value="" data-p="'+pid+'" data-s="'+si+'" oninput=rec()></td></tr>';}).join('');
+  return '<figure class=card>'+
+   '<img class=ph loading=lazy src="'+p.img+'" alt="'+p.name+' '+sec.colour+'">'+
+   '<figcaption class=cap><p class=nm>'+p.name+'</p><p class=kind>'+p.kind+'</p>'+
+   '<table>'+rows+'</table><div class=sub id="sub'+pid+'"></div></figcaption></figure>';}).join('');
+ s.innerHTML=h+'<div class=grid>'+cards+'</div>';
+ root.appendChild(s);
+});
+
+/* ---------- collect ---------- */
+function qty(pid,si){var i=document.querySelector('input[data-p="'+pid+'"][data-s="'+si+'"]');
+ return {inp:i,q:Math.max(0,parseInt(i.value||0)||0)};}
+function lines(){var out=[];
+ DATA.disp.forEach(function(sec){sec.pids.forEach(function(pid){var p=PROD[pid];
+  p.sizes.forEach(function(sz,si){var q=qty(pid,si).q;if(q>0)out.push({
+   pid:pid,colour:sec.colour,name:p.name,kind:p.kind,sz:sz.sz,bc:sz.bc,
+   q:q,wt:sz.wt,lineKg:sz.wt*q/1000});});});});
+ return out;}
+function totals(L){var t={u:0,g:0,styles:0},seen={};
+ L.forEach(function(l){t.u+=l.q;t.g+=l.wt*l.q;if(!seen[l.pid]){seen[l.pid]=1;t.styles++;}});
+ return t;}
+function rec(){var L=lines(),t=totals(L),per={};
+ L.forEach(function(l){var d=per[l.pid]||(per[l.pid]={u:0,g:0});d.u+=l.q;d.g+=l.wt*l.q;});
+ PROD.forEach(function(p){var sub=document.getElementById('sub'+p.pid),d=per[p.pid];
+  if(d){sub.className='sub on';sub.innerHTML='<b>'+d.u+' pcs</b> · '+(d.g/1000).toFixed(2)+' kg';}
+  else{sub.className='sub';sub.innerHTML='';}});
+ document.getElementById('tU').textContent=t.u;
+ document.getElementById('tW').innerHTML=(t.g/1000).toFixed(1)+' <small>kg</small>';
+ document.getElementById('tS').textContent=t.styles;
+ document.getElementById('bXls').disabled=t.u===0;document.getElementById('bMail').disabled=t.u===0;
+ return t;}
+
+/* Shared browser-side .xlsx writer for the Bayu lookbooks.
+   Pure vanilla JS: a store-method ZIP plus SpreadsheetML, no external library, so the
+   generated pages stay single self-contained files. Inlined at build time by
+   build-lookbook.py and build-collection.py -- edit here, never in a built page. */
+/* ---------- minimal xlsx writer (zip STORE + inline strings, no libraries) ---------- */
+var CRCT=(function(){var t=new Uint32Array(256);for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=(c&1)?(0xEDB88320^(c>>>1)):(c>>>1);t[n]=c>>>0;}return t;})();
+function crc32(u8){var c=0xFFFFFFFF;for(var i=0;i<u8.length;i++)c=CRCT[(c^u8[i])&0xFF]^(c>>>8);return (c^0xFFFFFFFF)>>>0;}
+function te(s){return new TextEncoder().encode(s);}
+function zipStore(files){
+ var d=new Date(),dt=((d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()/2))>>>0,
+     dd=(((d.getFullYear()-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate())>>>0;
+ var parts=[],cd=[],off=0;
+ files.forEach(function(f){
+  var nm=te(f.name),data=f.data,crc=crc32(data);
+  var lh=new Uint8Array(30+nm.length),v=new DataView(lh.buffer);
+  v.setUint32(0,0x04034b50,true);v.setUint16(4,20,true);v.setUint16(6,0x0800,true);v.setUint16(8,0,true);
+  v.setUint16(10,dt,true);v.setUint16(12,dd,true);v.setUint32(14,crc,true);
+  v.setUint32(18,data.length,true);v.setUint32(22,data.length,true);
+  v.setUint16(26,nm.length,true);v.setUint16(28,0,true);lh.set(nm,30);
+  parts.push(lh,data);
+  var ch=new Uint8Array(46+nm.length),w=new DataView(ch.buffer);
+  w.setUint32(0,0x02014b50,true);w.setUint16(4,20,true);w.setUint16(6,20,true);w.setUint16(8,0x0800,true);
+  w.setUint16(10,0,true);w.setUint16(12,dt,true);w.setUint16(14,dd,true);w.setUint32(16,crc,true);
+  w.setUint32(20,data.length,true);w.setUint32(24,data.length,true);w.setUint16(28,nm.length,true);
+  w.setUint32(42,off,true);ch.set(nm,46);cd.push(ch);
+  off+=lh.length+data.length;});
+ var cdlen=cd.reduce(function(a,b){return a+b.length},0);
+ var eo=new Uint8Array(22),e=new DataView(eo.buffer);
+ e.setUint32(0,0x06054b50,true);e.setUint16(8,files.length,true);e.setUint16(10,files.length,true);
+ e.setUint32(12,cdlen,true);e.setUint32(16,off,true);
+ var all=parts.concat(cd,[eo]),total=all.reduce(function(a,b){return a+b.length},0);
+ var buf=new Uint8Array(total),pos=0;all.forEach(function(u){buf.set(u,pos);pos+=u.length;});
+ return buf;}
+function xesc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function colL(n){var s='';while(n>=0){s=String.fromCharCode(65+(n%26))+s;n=Math.floor(n/26)-1;}return s;}
+/* cell: {v:value, s:styleIndex, t:'s'|'n'} */
+function sheetXml(rows,cols){
+ var out=['<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><cols>'];
+ cols.forEach(function(w,i){out.push('<col min="'+(i+1)+'" max="'+(i+1)+'" width="'+w+'" customWidth="1"/>');});
+ out.push('</cols><sheetData>');
+ rows.forEach(function(cells,ri){
+  out.push('<row r="'+(ri+1)+'">');
+  cells.forEach(function(c,ci){
+   if(c===null||c===undefined)return;
+   var ref=colL(ci)+(ri+1),st=c.s?' s="'+c.s+'"':'';
+   if(c.t==='n')out.push('<c r="'+ref+'"'+st+'><v>'+c.v+'</v></c>');
+   else out.push('<c r="'+ref+'"'+st+' t="inlineStr"><is><t xml:space="preserve">'+xesc(c.v)+'</t></is></c>');});
+  out.push('</row>');});
+ out.push('</sheetData></worksheet>');
+ return out.join('');}
+var STYLES='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'+
+ '<numFmts count="1"><numFmt numFmtId="164" formatCode="0.000"/></numFmts>'+
+ '<fonts count="5">'+
+ '<font><sz val="11"/><name val="Calibri"/></font>'+
+ '<font><b/><sz val="11"/><name val="Calibri"/></font>'+
+ '<font><b/><sz val="14"/><color rgb="FF1F3B57"/><name val="Calibri"/></font>'+
+ '<font><sz val="10"/><color rgb="FF6B7280"/><name val="Calibri"/></font>'+
+ '<font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font>'+
+ '</fonts>'+
+ '<fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill>'+
+ '<fill><patternFill patternType="solid"><fgColor rgb="FF1F3B57"/><bgColor indexed="64"/></patternFill></fill></fills>'+
+ '<borders count="2"><border><left/><right/><top/><bottom/><diagonal/></border>'+
+ '<border><left/><right/><top style="thin"><color rgb="FF1F3B57"/></top><bottom/><diagonal/></border></borders>'+
+ '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>'+
+ '<cellXfs count="9">'+
+ '<xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/>'+
+ '<xf numFmtId="0" fontId="2" fillId="0" borderId="0" xfId="0" applyFont="1"/>'+
+ '<xf numFmtId="0" fontId="4" fillId="2" borderId="0" xfId="0" applyFont="1" applyFill="1"/>'+
+ '<xf numFmtId="4" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/>'+
+ '<xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/>'+
+ '<xf numFmtId="4" fontId="1" fillId="0" borderId="1" xfId="0" applyNumberFormat="1" applyFont="1" applyBorder="1"/>'+
+ '<xf numFmtId="0" fontId="3" fillId="0" borderId="0" xfId="0" applyFont="1"/>'+
+ '<xf numFmtId="164" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/>'+
+ '<xf numFmtId="0" fontId="1" fillId="0" borderId="1" xfId="0" applyFont="1" applyBorder="1"/>'+
+ '</cellXfs>'+
+ '<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles>'+
+ '</styleSheet>';
+function buildXlsx(rows,cols){
+ var f=[
+  {name:'[Content_Types].xml',data:te('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>')},
+  {name:'_rels/.rels',data:te('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>')},
+  {name:'xl/workbook.xml',data:te('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="Order" sheetId="1" r:id="rId1"/></sheets></workbook>')},
+  {name:'xl/_rels/workbook.xml.rels',data:te('<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>')},
+  {name:'xl/styles.xml',data:te(STYLES)},
+  {name:'xl/worksheets/sheet1.xml',data:te(sheetXml(rows,cols))}];
+ return zipStore(f);}
+
+/* ---------- cell helpers ---------- */
+function S(v,s){return {v:v,s:s||0};}
+function N(v,s){return {v:v,t:'n',s:s||0};}
+function r2(v){return Math.round(v*100)/100;}
+function csvOf(rows){return rows.map(function(cs){return cs.map(function(c){
+ if(c===null||c===undefined)return '';var v=String(c.v);
+ return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}).join(',')}).join('\n');}
+
+/* ---------- hand the file to the viewer ----------
+   Works on any static host via a blob link. Inside the claude.ai artifact viewer that is
+   blocked, so use claude.use("downloads") there, falling back to CSV because .xlsx is not
+   on that viewer's allowlist. Returns 'saved' | 'declined' | 'failed'. */
+async function saveGeneratedFile(bytes,fname,csvRows){
+ try{
+  if(window.claude&&typeof window.claude.use==='function'){
+   var dl=await window.claude.use('downloads');
+   if(dl){
+    try{await dl.save({filename:fname,data:bytes});return 'saved';}
+    catch(err){
+     if(err&&(err.code==='rejected_extension'||err.code==='extension_not_enabled')){
+      try{await dl.save({filename:fname.replace(/\.xlsx$/,'.csv'),data:csvOf(csvRows)});return 'saved';}catch(e2){}
+     }
+     if(err&&err.code==='declined')return 'declined';
+    }
+   }
+  }
+  var blob=new Blob([bytes],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+  var url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download=fname;document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(url)},2000);
+  return 'saved';
+ }catch(e){return 'failed';}
+}
+function todayISO(){var d=new Date();return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+
+
+/* ---------- the orderlist ---------- */
+var COLW=[20,22,11,10,16,7,15,16];
+function shopName(){return (document.getElementById('who').value||'').trim();}
+function orderRows(L,t){
+ var who=shopName();
+ var r=[[S('BAYU THE LABEL — WHOLESALE REQUEST',1)],
+        [S('Customer',4),S(who||'(please add your shop name)')],
+        [S('Date',4),S(todayISO())],
+        [S('Terms',4),S(TERMS)],
+        []];
+ r.push(['Set / colour','Style','Type','Size','Barcode','Qty','Unit weight (g)','Line weight (kg)']
+        .map(function(h){return S(h,2)}));
+ L.forEach(function(l){r.push([S(l.colour),S(l.name),S(l.kind),S(l.sz),S(l.bc),
+   N(l.q),N(l.wt),N(l.lineKg,7)]);});
+ /* only the per-line columns are totalled; unit weight is per-piece so its total cell stays blank */
+ r.push([]);
+ r.push([S('TOTAL',8),S('',8),S('',8),S('',8),S('',8),N(t.u,8),S('',8),N(t.g/1000,7)]);
+ r.push([]);
+ r.push([S('Total pieces',4),N(t.u)]);
+ r.push([S('Total styles',4),N(t.styles)]);
+ r.push([S('Total weight (kg)',4),N(t.g/1000,7)]);
+ r.push([]);
+ r.push([S('Bayu The Label B.V. · Binckhorstlaan 36 H01, 2516BE Den Haag, The Netherlands · '+TO,6)]);
+ return r;}
+
+async function makeOrderlist(){
+ var L=lines(),t=totals(L);
+ if(!L.length){alert('Please enter some quantities first.');return;}
+ var rows=orderRows(L,t),bytes=buildXlsx(rows,COLW);
+ var who=shopName().toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+ var fname='bayu-request-'+(who||SLUG)+'-'+todayISO()+'.xlsx';
+ var btn=document.getElementById('bXls'),old=btn.textContent;
+ btn.textContent='Preparing…';btn.disabled=true;
+ var res=await saveGeneratedFile(bytes,fname,rows);
+ if(res==='saved'){
+  btn.textContent='Orderlist saved ✓';
+  document.getElementById('hint').innerHTML='Your orderlist has been saved. Please <b>email it back to us</b> at '+TO+' and we will confirm availability, prices and terms.';
+  setTimeout(restore,2500);
+ }else if(res==='declined'){restore();}
+ else{alert('Sorry, the orderlist could not be created here. Please press "Email request" instead.');restore();}
+ function restore(){btn.textContent=old;btn.disabled=false;}
+}
+
+/* ---------- email fallback ---------- */
+function summary(){var L=lines(),t=totals(L);if(!L.length)return null;
+ var who=shopName();
+ var out=['BAYU THE LABEL - WHOLESALE REQUEST',who?('Customer: '+who):'',TERMS,''].filter(Boolean),cur='';
+ L.forEach(function(l){if(cur!==l.colour){cur=l.colour;out.push('== '+l.colour.toUpperCase()+' ==');}
+  out.push('  '+l.name+' / '+l.sz+' x '+l.q+'  ('+l.bc+')');});
+ out.push('','----------------------------------------');
+ out.push('TOTAL: '+t.u+' pieces across '+t.styles+' styles · '+(t.g/1000).toFixed(1)+' kg');
+ return out.join('\n');}
+function emailOrder(){var t=summary();if(!t){alert('Please enter some quantities first.');return;}
+ var url='mailto:'+TO+'?subject='+encodeURIComponent('Wholesale request - Bayu the Label')+'&body='+encodeURIComponent(t);
+ if(url.length>1900){
+  navigator.clipboard.writeText(t).then(function(){alert('Your request is long, so it has been copied to your clipboard. Please paste it into an email to '+TO+' - or use "Make orderlist" for the Excel file.');},
+   function(){alert('Please use "Make orderlist" instead - your request is too long for an email link.');});
+  return;}
+ window.location.href=url;}
+rec();
+</script></body></html>
