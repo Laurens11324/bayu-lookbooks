@@ -18,15 +18,15 @@ Everything under `site/` is published to GitHub Pages. Pages carry `noindex,nofo
 repository is **public**, so treat anything here as disclosable. Never put cost prices,
 margins, supplier terms or customer contact details in it.
 
-> Note, 23 December 2026: `noindex,nofollow` and `robots.txt` do not restrict access. Anyone
-> with the address can open a page.
+> Note, 23 December 2026: the "only reachable by its direct link" claim above is inaccurate.
+> `noindex,nofollow` and `robots.txt` do not restrict access, and because this repository is
+> public, its files and their history can be found and read without being given a link.
 
 **Do not edit `site/` by hand.** Manual edits here may be overwritten.
 
 | Lookbook | Live at | Shows |
 |---|---|---|
 | Wholesale Collection | `/collection/` | Photos and sizes only — no prices, no stock figures |
-| Partner offer | Not listed here | Priced offer with an order form |
 
 > Note, 23 December 2026: "no prices" in the first row is outdated.
 > `site/collection/index.html` now shows retail prices and an order form, and marks some sizes
