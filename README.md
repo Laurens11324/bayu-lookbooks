@@ -9,7 +9,7 @@ Pages. It can also be started by hand (`workflow_dispatch`).
 A change that touches neither path, such as a README-only change, does not start a deploy.
 
 This is based on the workflow file in this repository. GitHub settings (Pages source, branch
-protection, environment rules) were not verified in this check.
+protection, environment rules) were not verified.
 
 Static hosting for the discounted wholesale offers we send to retail partners.
 
@@ -18,14 +18,16 @@ Everything under `site/` is published to GitHub Pages. Pages carry `noindex,nofo
 repository is **public**, so treat anything here as disclosable. Never put cost prices,
 margins, supplier terms or customer contact details in it.
 
-**Do not edit `site/` by hand.** The lookbooks are generated from the private vault
-(`2nd-brain`, `02-projects/wholesale-lookbooks/`) by `build-lookbook.py` and pushed here by
-`publish.sh`. Editing here just gets overwritten on the next publish.
+> Note, 23 December 2026: `noindex,nofollow` and `robots.txt` do not restrict access. Anyone
+> with the address can open a page.
+
+**Do not edit `site/` by hand.** The lookbooks are generated and published from elsewhere, so
+manual edits here may be overwritten on the next publish.
 
 | Lookbook | Live at | Shows |
 |---|---|---|
 | Wholesale Collection | `/collection/` | Photos and sizes only — no prices, no stock figures |
-| TISA Fashion, Bonaire | `/tisa-fashion/` | Priced clearance offer with an order form |
+| Partner offer | Not listed here | Priced offer with an order form |
 
 > Note, 23 December 2026: "no prices" in the first row is outdated.
 > `site/collection/index.html` now shows retail prices and an order form, and marks some sizes
