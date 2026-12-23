@@ -11,7 +11,7 @@ A change that touches neither path, such as a README-only change, does not start
 This is based on the workflow file in this repository. GitHub settings (Pages source, branch
 protection, environment rules) were not verified.
 
-Static hosting for the discounted wholesale offers we send to retail partners.
+Static hosting for wholesale lookbook pages.
 
 Everything under `site/` is published to GitHub Pages. Pages carry `noindex,nofollow` and
 `robots.txt` disallows crawling, so an offer is only reachable by its direct link — but this
@@ -21,8 +21,7 @@ margins, supplier terms or customer contact details in it.
 > Note, 23 December 2026: `noindex,nofollow` and `robots.txt` do not restrict access. Anyone
 > with the address can open a page.
 
-**Do not edit `site/` by hand.** The lookbooks are generated and published from elsewhere, so
-manual edits here may be overwritten on the next publish.
+**Do not edit `site/` by hand.** Manual edits here may be overwritten.
 
 | Lookbook | Live at | Shows |
 |---|---|---|
